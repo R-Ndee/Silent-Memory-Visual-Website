@@ -65,7 +65,7 @@ function initContactForm() {
 
     // Prepare WhatsApp link with data summary
     const waText = generateWhatsAppSummary(formObj);
-    const waLink = `https://wa.me/6285696293686?text=${encodeURIComponent(waText)}`;
+    const waLink = `https://wa.me/6288906147574?text=${encodeURIComponent(waText)}`;
 
     // Open WhatsApp directly in a new tab
     window.open(waLink, '_blank');
