@@ -1,0 +1,111 @@
+/* ==========================================================================
+   SILENT MEMORY PHOTOGRAPHY - PRIVACY POLICY PAGE STYLES
+   Single reading column for long-form legal text.
+   ========================================================================== */
+
+.legal {
+  max-width: 760px;
+  margin: 0 auto;
+  padding-top: calc(var(--navbar-height) + 2.5rem);
+  padding-bottom: 5rem;
+}
+
+.legal-back {
+  display: inline-block;
+  padding: 0.6rem 0;
+  margin-bottom: 1.25rem;
+  font-size: 0.95rem;
+}
+
+.legal-updated {
+  margin-top: 1rem;
+  color: var(--text-secondary);
+}
+
+.legal-toc {
+  margin: 2.5rem 0 1rem;
+  padding: 1.5rem;
+  background-color: #F5F3EF;
+  border: 1px solid var(--border-color);
+}
+
+.legal-toc h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.75rem;
+}
+
+.legal-toc ol {
+  columns: 2;
+  column-gap: 2rem;
+  padding-left: 1.6rem;
+  list-style: decimal;
+}
+
+.legal-toc li {
+  break-inside: avoid;
+}
+
+.legal-toc a {
+  display: block;
+  padding: 0.3rem 0;
+  font-size: 0.95rem;
+}
+
+.legal section {
+  padding-top: 2.5rem;
+  scroll-margin-top: calc(var(--navbar-height) - 0.5rem);
+}
+
+.legal section h2 {
+  font-size: clamp(1.5rem, 2.5vw, 1.85rem);
+  margin-bottom: 1rem;
+}
+
+.legal section h3 {
+  font-size: 1.2rem;
+  margin: 1.75rem 0 0.6rem;
+}
+
+.legal section p,
+.legal section li {
+  line-height: 1.75;
+  overflow-wrap: break-word;
+}
+
+.legal section p + p,
+.legal section ul + p {
+  margin-top: 1rem;
+}
+
+.legal section ul {
+  margin-top: 0.75rem;
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+
+.legal section li + li {
+  margin-top: 0.5rem;
+}
+
+.legal section a,
+.legal-back {
+  color: var(--accent-gold);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.legal a:hover {
+  color: var(--accent-gold-hover);
+}
+
+.legal a:focus-visible {
+  outline: 2px solid var(--accent-gold);
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .legal-toc ol {
+    columns: 1;
+  }
+}
