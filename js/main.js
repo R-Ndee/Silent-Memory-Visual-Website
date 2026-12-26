@@ -58,19 +58,16 @@ function initMobileMenu() {
  * Mark current page link as active in header
  */
 function initActiveNavLink() {
-  const currentPath = window.location.pathname.split('/').pop() || 'index.html';
+  // Cloudflare serves /pricelist without .html, so compare names without the extension
+  const currentPath = window.location.pathname.split('/').pop().replace(/\.html$/, '') || 'index';
   const links = document.querySelectorAll('.nav-link, .mobile-nav-link');
 
   links.forEach(link => {
     const href = link.getAttribute('href');
     if (!href) return;
-    const pageName = href.split('/').pop().split('#')[0].split('?')[0];
+    const pageName = href.split('/').pop().split('#')[0].split('?')[0].replace(/\.html$/, '');
 
-    if (
-      pageName === currentPath ||
-      (currentPath === '' && pageName === 'index.html') ||
-      (currentPath === 'index.html' && pageName === 'index.html')
-    ) {
+    if (pageName === currentPath) {
       link.classList.add('active');
     } else {
       link.classList.remove('active');

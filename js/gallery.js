@@ -25,7 +25,8 @@ const CATEGORIES_DATA = {
       { id: 'pageant', label: 'Pageant' },
       { id: 'others', label: 'Others' }
     ],
-    hasPricelist: false
+    hasPricelist: true,
+    pricelistAnchor: 'private-photoshoot'
   },
   'romantic-package': {
     name: 'Romantic Package',
@@ -36,7 +37,8 @@ const CATEGORIES_DATA = {
       { id: 'engagement', label: 'Engagement' },
       { id: 'wedding', label: 'Wedding' }
     ],
-    hasPricelist: false
+    hasPricelist: true,
+    pricelistAnchor: 'romantic-package'
   },
   'love-package': {
     name: 'Romantic Package',
@@ -47,7 +49,8 @@ const CATEGORIES_DATA = {
       { id: 'engagement', label: 'Engagement' },
       { id: 'wedding', label: 'Wedding' }
     ],
-    hasPricelist: false
+    hasPricelist: true,
+    pricelistAnchor: 'romantic-package'
   },
   'event-documentation': {
     name: 'Event Documentation',
@@ -103,7 +106,26 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   initMainFilters();
   renderGallery();
+  window.addEventListener('popstate', showCategoryFromUrl);
 });
+
+/**
+ * Show the category in the URL again when the visitor uses Back or Forward
+ */
+function showCategoryFromUrl() {
+  const href = window.location.href;
+  const category = new URL(href).searchParams.get('category');
+  setMediaType('photo'); // resets the filters and clears the query string
+  window.history.replaceState({}, '', href);
+  if (!category || !CATEGORIES_DATA[category]) return;
+
+  currentCategory = category;
+  document.querySelectorAll('.filter-btn-main').forEach(button => {
+    button.classList.toggle('active', button.dataset.category === category);
+  });
+  renderSubFilters();
+  renderGallery();
+}
 
 /**
  * Initialize Main Category Filter Buttons
@@ -466,7 +488,7 @@ function updateLightboxContent() {
   const categoryUpper = (item.category || '').toUpperCase().replace('-', ' ');
 
   if (captionEl) {
-    captionEl.innerText = `${categoryUpper} · ${item.year || '2026'} — ${item.title || ''}`;
+    captionEl.innerText = `${categoryUpper} · ${item.year || '2026'}${item.title ? ` — ${item.title}` : ''}`;
   }
 
   if (imgEl && placeholderEl) {

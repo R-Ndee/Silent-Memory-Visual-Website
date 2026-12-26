@@ -37,6 +37,12 @@
   flex-direction: column;
 }
 
+.team-img {
+  width: 100%;
+  aspect-ratio: 2/3;
+  object-fit: cover;
+}
+
 .team-img-placeholder {
   width: 100%;
   aspect-ratio: 4/5;
@@ -70,20 +76,6 @@
   color: var(--accent-gold);
   font-weight: 500;
   line-height: 1.4;
-}
-
-.team-wa-link {
-  margin-top: 0.75rem;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  color: var(--text-primary);
-  font-weight: 500;
-  font-size: 0.85rem;
-}
-
-.team-wa-link:hover {
-  color: var(--accent-gold);
 }
 
 /* Story Placeholder Section */

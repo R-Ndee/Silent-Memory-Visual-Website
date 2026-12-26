@@ -50,7 +50,7 @@ window.GALLERY_MANIFEST = [
     "subcategory": "pageant",
     "media_type": "photo",
     "orientation": "landscape",
-    "year": 2026,
+    "year": 2025,
     "featured": true,
     "title": "Regional Pageant Stage Presentation"
   },
@@ -61,9 +61,9 @@ window.GALLERY_MANIFEST = [
     "subcategory": "pageant",
     "media_type": "photo",
     "orientation": "landscape",
-    "year": 2026,
+    "year": 2025,
     "featured": true,
-    "title": "Pageant Finalist Crowning Moment"
+    "title": "Pageant Finalists on Stage"
   },
   {
     "id": "graduation-graduation1",
@@ -107,7 +107,7 @@ window.GALLERY_MANIFEST = [
     "orientation": "landscape",
     "year": 2026,
     "featured": false,
-    "title": "Campus Landmark Graduation Sunset"
+    "title": "Nursing Graduate with Bouquet"
   },
   {
     "id": "graduation-graduation5",
@@ -173,7 +173,7 @@ window.GALLERY_MANIFEST = [
     "orientation": "portrait",
     "year": 2026,
     "featured": true,
-    "title": "Engagement Family Celebration"
+    "title": "Engaged Couple in Front of the Church"
   },
   {
     "id": "private-photoshoot-model-model1",
@@ -217,7 +217,7 @@ window.GALLERY_MANIFEST = [
     "orientation": "portrait",
     "year": 2026,
     "featured": false,
-    "title": "Miss Manado Pageant Portrait Session"
+    "title": "Batik Pageant Portrait"
   },
   {
     "id": "private-photoshoot-pageant-privatepeagent2",
@@ -228,7 +228,7 @@ window.GALLERY_MANIFEST = [
     "orientation": "portrait",
     "year": 2026,
     "featured": true,
-    "title": "Evening Gown Pageant Portrait"
+    "title": "Batik Pageant Group Portrait"
   },
   {
     "id": "commercial-commercial1",
@@ -261,7 +261,7 @@ window.GALLERY_MANIFEST = [
     "orientation": "portrait",
     "year": 2026,
     "featured": true,
-    "title": "Commercial Studio Portrait"
+    "title": "Coffee Preparation Detail"
   },
   {
     "id": "commercial-commercial4",
@@ -317,17 +317,6 @@ window.GALLERY_MANIFEST = [
     "year": 2026,
     "featured": false,
     "title": "Faculty Graduation Highlight"
-  },
-  {
-    "id": "graduation-graduation12",
-    "src": "graduation/graduation-graduation12",
-    "category": "graduation",
-    "subcategory": null,
-    "media_type": "photo",
-    "orientation": "portrait",
-    "year": 2026,
-    "featured": false,
-    "title": "Campus Architecture Portrait"
   },
   {
     "id": "graduation-graduation8",
@@ -437,7 +426,7 @@ window.GALLERY_MANIFEST = [
     "orientation": "portrait",
     "year": 2026,
     "featured": true,
-    "title": "Romantic Engagement Outdoor Session"
+    "title": "Engagement Ring Couple Portrait"
   },
   {
     "id": "private-photoshoot-pageant-privatepeagent3",
@@ -470,7 +459,7 @@ window.GALLERY_MANIFEST = [
     "orientation": "portrait",
     "year": 2026,
     "featured": false,
-    "title": "Intimate Evening Birthday Toast"
+    "title": "Little Prince Birthday Portrait"
   },
   {
     "id": "event-documentation-church-event-church7",
@@ -481,7 +470,7 @@ window.GALLERY_MANIFEST = [
     "orientation": "landscape",
     "year": 2026,
     "featured": false,
-    "title": "Church Choir Fellowship Performance"
+    "title": "Child Blessing at Church"
   },
   {
     "id": "event-documentation-pageant-eventpeagent3",
@@ -490,9 +479,9 @@ window.GALLERY_MANIFEST = [
     "subcategory": "pageant",
     "media_type": "photo",
     "orientation": "landscape",
-    "year": 2026,
+    "year": 2025,
     "featured": false,
-    "title": "Pageant Evening Gown Runway"
+    "title": "Pageant Awarding Moment"
   },
   {
     "id": "event-documentation-pageant-eventpeagent4",
@@ -501,9 +490,9 @@ window.GALLERY_MANIFEST = [
     "subcategory": "pageant",
     "media_type": "photo",
     "orientation": "landscape",
-    "year": 2026,
+    "year": 2025,
     "featured": false,
-    "title": "National Costume Pageant Showcase"
+    "title": "Pageant Title Handover"
   },
   {
     "id": "event-documentation-pageant-eventpeagent5",
@@ -512,9 +501,9 @@ window.GALLERY_MANIFEST = [
     "subcategory": "pageant",
     "media_type": "photo",
     "orientation": "landscape",
-    "year": 2026,
+    "year": 2025,
     "featured": false,
-    "title": "Pageant Finalist Interview Round"
+    "title": "Crowned Pageant Winners"
   },
   {
     "id": "event-documentation-pageant-eventpeagent6",
@@ -523,7 +512,7 @@ window.GALLERY_MANIFEST = [
     "subcategory": "pageant",
     "media_type": "photo",
     "orientation": "landscape",
-    "year": 2026,
+    "year": 2025,
     "featured": false,
     "title": "Coronation Ceremony Highlight"
   },
@@ -536,7 +525,7 @@ window.GALLERY_MANIFEST = [
     "orientation": "landscape",
     "year": 2026,
     "featured": false,
-    "title": "Campus Field Graduation Toss"
+    "title": "Graduation Medal Detail"
   },
   {
     "id": "graduation-graduation16",
@@ -558,7 +547,7 @@ window.GALLERY_MANIFEST = [
     "orientation": "portrait",
     "year": 2026,
     "featured": false,
-    "title": "Graduation Family Group Celebration"
+    "title": "Graduate Portrait by the Campus Statue"
   },
   {
     "id": "graduation-graduation7",
@@ -579,7 +568,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "landscape",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Graduation with Loved Ones"
   },
   {
     "id": "romantic-package-couple-couple4",
@@ -589,7 +579,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Couple Crosswalk Stroll"
   },
   {
     "id": "romantic-package-couple-couple5",
@@ -599,7 +590,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": true
+    "featured": true,
+    "title": "Candid Couple Street Walk"
   },
   {
     "id": "romantic-package-engagement-engagement4",
@@ -609,7 +601,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": true
+    "featured": true,
+    "title": "Engagement Rings and Florals"
   },
   {
     "id": "romantic-package-engagement-engagement5",
@@ -619,7 +612,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "landscape",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Dreamy Engagement Ring Portrait"
   },
   {
     "id": "private-photoshoot-pageant-privatepeagent4",
@@ -629,7 +623,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Batik Group Portrait on the Terrace"
   },
   {
     "id": "private-photoshoot-pageant-privatepeagent5",
@@ -639,7 +634,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Batik Portrait in the Garden"
   },
   {
     "id": "private-photoshoot-model-model10",
@@ -649,7 +645,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": true
+    "featured": true,
+    "title": "Varsity Jacket Outdoor Portrait"
   },
   {
     "id": "private-photoshoot-model-model11",
@@ -659,7 +656,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "landscape",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Behind the Book Portrait"
   },
   {
     "id": "private-photoshoot-model-model12",
@@ -669,7 +667,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Low Angle Portrait with Glasses"
   },
   {
     "id": "private-photoshoot-model-model5",
@@ -679,7 +678,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "landscape",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Night Street Model Portrait"
   },
   {
     "id": "private-photoshoot-model-model6",
@@ -689,7 +689,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Stairway Silhouette Portrait"
   },
   {
     "id": "private-photoshoot-model-model7",
@@ -699,7 +700,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "landscape",
     "year": 2026,
-    "featured": true
+    "featured": true,
+    "title": "Red Light Portrait"
   },
   {
     "id": "private-photoshoot-model-model8",
@@ -709,7 +711,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Low Key Night Portrait"
   },
   {
     "id": "private-photoshoot-model-model9",
@@ -719,7 +722,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "landscape",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Seaside Sunset Model Portrait"
   },
   {
     "id": "romantic-package-engagement-engagement10",
@@ -729,7 +733,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": true
+    "featured": true,
+    "title": "Engaged Couple Garden Walk"
   },
   {
     "id": "romantic-package-engagement-engagement11",
@@ -739,7 +744,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": true
+    "featured": true,
+    "title": "Floral Arch Engagement Portrait"
   },
   {
     "id": "romantic-package-engagement-engagement12",
@@ -749,7 +755,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": true
+    "featured": true,
+    "title": "Engagement Ring on the Shoulder"
   },
   {
     "id": "romantic-package-engagement-engagement13",
@@ -759,7 +766,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Engagement Rings Close-Up"
   },
   {
     "id": "romantic-package-engagement-engagement14",
@@ -769,7 +777,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Engaged Couple Holding Hands"
   },
   {
     "id": "romantic-package-engagement-engagement7",
@@ -779,7 +788,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Engaged Couple Showing Their Rings"
   },
   {
     "id": "romantic-package-engagement-engagement8",
@@ -789,7 +799,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "landscape",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Engagement Portrait by the Flower Wall"
   },
   {
     "id": "romantic-package-engagement-engagement9",
@@ -799,7 +810,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Engaged Couple on the Stairway"
   },
   {
     "id": "private-photoshoot-model-model13",
@@ -809,7 +821,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Red Dress Garden Portrait"
   },
   {
     "id": "private-photoshoot-model-model14",
@@ -819,7 +832,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Red Dress Portrait on the Lawn"
   },
   {
     "id": "private-photoshoot-model-model15",
@@ -829,7 +843,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "landscape",
     "year": 2026,
-    "featured": true
+    "featured": true,
+    "title": "Action Movie Concept Group Shoot"
   },
   {
     "id": "private-photoshoot-model-model16",
@@ -839,7 +854,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "landscape",
     "year": 2026,
-    "featured": true
+    "featured": true,
+    "title": "Dusk Editorial Portrait"
   },
   {
     "id": "private-photoshoot-model-model17",
@@ -849,7 +865,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "landscape",
     "year": 2026,
-    "featured": true
+    "featured": true,
+    "title": "Action Movie Concept Portrait"
   },
   {
     "id": "commercial-commercial7",
@@ -859,7 +876,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Cafe Apron Branding Detail"
   },
   {
     "id": "commercial-commercial8",
@@ -869,7 +887,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Cafe Menu Branding Detail"
   },
   {
     "id": "event-documentation-pageant-eventpeagent7",
@@ -879,7 +898,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "landscape",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Student Competition Grand Final"
   },
   {
     "id": "graduation-graduation19",
@@ -889,7 +909,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Graduate Walking the Campus Field"
   },
   {
     "id": "graduation-graduation20",
@@ -899,7 +920,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Graduate Facing Proud Parents"
   },
   {
     "id": "graduation-graduation21",
@@ -909,7 +931,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "landscape",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Graduation Cap Portrait"
   },
   {
     "id": "graduation-graduation22",
@@ -919,7 +942,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": true
+    "featured": true,
+    "title": "Graduation Medal and Batik Detail"
   },
   {
     "id": "graduation-graduation23",
@@ -929,7 +953,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "landscape",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Graduate in the Campus Sunlight"
   },
   {
     "id": "graduation-graduation24",
@@ -939,7 +964,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": true
+    "featured": true,
+    "title": "Joyful Graduate at the Campus Hall"
   },
   {
     "id": "graduation-graduation25",
@@ -949,7 +975,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Diploma in Hand Detail"
   },
   {
     "id": "graduation-graduation26",
@@ -959,7 +986,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Graduate with a Loved One"
   },
   {
     "id": "graduation-graduation27",
@@ -969,7 +997,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": true
+    "featured": true,
+    "title": "Graduate by the Campus Statue"
   },
   {
     "id": "graduation-graduation28",
@@ -979,7 +1008,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Graduation Tassel Portrait"
   },
   {
     "id": "graduation-graduation29",
@@ -989,7 +1019,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "landscape",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Sam Ratulangi University Sash Detail"
   },
   {
     "id": "graduation-graduation30",
@@ -999,7 +1030,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "landscape",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Graduate with Parents"
   },
   {
     "id": "graduation-graduation31",
@@ -1009,7 +1041,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Graduate at the Campus Courtyard"
   },
   {
     "id": "graduation-graduation32",
@@ -1019,7 +1052,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": true
+    "featured": true,
+    "title": "Graduate Under the Campus Trees"
   },
   {
     "id": "graduation-graduation33",
@@ -1029,7 +1063,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Kebaya Graduation Portrait"
   },
   {
     "id": "graduation-graduation34",
@@ -1039,7 +1074,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Graduate Walking Through Campus"
   },
   {
     "id": "private-photoshoot-model-model18",
@@ -1049,7 +1085,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "landscape",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Golden Light Close-Up Portrait"
   },
   {
     "id": "private-photoshoot-model-model19",
@@ -1059,7 +1096,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "landscape",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Neon Night Portrait"
   },
   {
     "id": "private-photoshoot-others-privatebirthday1",
@@ -1069,7 +1107,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "portrait",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Second Birthday Portrait"
   },
   {
     "id": "private-photoshoot-others-privatebirthday2",
@@ -1079,7 +1118,8 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "landscape",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Second Birthday Family Portrait"
   },
   {
     "id": "romantic-package-engagement-engagement15",
@@ -1089,6 +1129,7 @@ window.GALLERY_MANIFEST = [
     "media_type": "photo",
     "orientation": "landscape",
     "year": 2026,
-    "featured": false
+    "featured": false,
+    "title": "Engagement Ring Box Detail"
   }
 ];

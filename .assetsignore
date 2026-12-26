@@ -6,3 +6,6 @@ tools/
 original/
 *.md
 .venv
+wrangler.jsonc
+outdir_test/
+.codegraph
